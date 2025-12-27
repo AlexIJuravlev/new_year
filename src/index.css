@@ -1,0 +1,11 @@
+:root{
+  background-color: red;
+  background-image: url('./img/0d48625e00311f0ab22aeff0e6241ad_1.jpeg');
+  background-size: cover;
+  /* background-repeat: no-repeat; */
+  width: 100%;
+}
+
+body{
+  margin: 0;
+}
